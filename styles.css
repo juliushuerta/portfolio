@@ -1,0 +1,156 @@
+:root{
+  --bg:#0f1724;
+  --card:#0b1220;
+  --muted:#9aa4b2;
+  --accent:#4f46e5;
+  --glass: rgba(255,255,255,0.03);
+  --radius:12px;
+  --max:980px;
+}
+
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;
+  font-family: 'Inter', system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  background: linear-gradient(180deg,#071029 0%, #07172a 100%);
+  color:#e6eef8;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  line-height:1.5;
+  padding-bottom:40px;
+}
+
+.container{
+  width: calc(100% - 40px);
+  max-width: var(--max);
+  margin: 0 auto;
+}
+
+/* Header */
+.site-header{
+  background: linear-gradient(90deg, rgba(15,23,36,0.6), rgba(7,17,38,0.3));
+  backdrop-filter: blur(6px);
+  border-bottom: 1px solid rgba(255,255,255,0.03);
+}
+.header-inner{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:16px;
+  padding:18px 0;
+}
+.brand{display:flex;align-items:center;gap:12px}
+.avatar{
+  width:56px;height:56px;border-radius:10px;background:var(--glass);
+  display:flex;align-items:center;justify-content:center;font-weight:700;color:var(--accent);
+  font-size:18px;border:1px solid rgba(255,255,255,0.03);
+}
+.sub{margin:0;color:var(--muted);font-size:13px}
+
+/* Header name and role */
+.header-inner .brand > div h1 {
+  margin: 0;
+  font-size: 20px;      /* slightly larger name if needed */
+  line-height: 1.05;    /* bring sub text closer */
+  font-weight: 700;
+}
+
+.header-inner .brand > div .sub {
+  margin: 4px 0 0;      /* move closer to the name */
+  font-size: 14px;      /* bigger role text */
+  font-weight: 600;
+  color: var(--muted);
+}
+
+/* Intro */
+.intro{padding:28px 0 8px}
+.intro h2{margin:0 0 8px;font-size:20px}
+.lead{margin:0;color:var(--muted)}
+
+/* Buttons */
+.btn{
+  display:inline-block;padding:10px 14px;border-radius:10px;background:linear-gradient(90deg,var(--accent),#7c5cff);
+  color:white;text-decoration:none;font-weight:600;border:1px solid rgba(255,255,255,0.04);
+  transition:transform .15s ease, box-shadow .15s ease;
+}
+.btn:hover{transform:translateY(-2px);box-shadow:0 6px 18px rgba(79,70,229,0.15)}
+
+/* Timeline */
+.timeline{position:relative;padding:24px 0 40px}
+.timeline:before{
+  content:"";position:absolute;left:36px;top:0;bottom:0;width:2px;background:linear-gradient(180deg,rgba(255,255,255,0.03),rgba(255,255,255,0.02));
+  border-radius:2px;
+}
+.timeline-item{display:flex;gap:16px;position:relative;padding:18px 0}
+.timeline-marker{
+  width:16px;height:16px;border-radius:50%;background:var(--accent);border:3px solid var(--card);
+  margin-left:28px;margin-top:6px;flex:0 0 16px;
+  box-shadow:0 4px 12px rgba(79,70,229,0.14);
+}
+.timeline-content{
+  position:relative;
+  overflow:hidden; /* keep details collapse tidy */
+  background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+  border:1px solid rgba(255,255,255,0.03);
+  padding:14px;border-radius:12px;margin-left:8px;flex:1;
+  box-shadow: 0 6px 18px rgba(2,6,23,0.6);
+}
+.timeline-content h3{margin:0 0 6px;font-size:16px}
+.meta{font-size:13px;color:var(--muted);margin-bottom:8px}
+.company{font-weight:600;color:#fff}
+.date{color:var(--muted)}
+
+/* Contact */
+.contact{padding:20px 0 36px;text-align:center}
+.contact .btn{margin-top:8px}
+
+/* Footer */
+.site-footer{border-top:1px solid rgba(255,255,255,0.03);padding:18px 0;margin-top:20px;color:var(--muted);text-align:center}
+
+/* Responsive and larger layouts */
+@media (min-width:760px){
+  .timeline{padding-left:80px}
+  .timeline:before{left:72px}
+  .timeline-item{align-items:flex-start}
+  .timeline-marker{margin-left:56px}
+  .timeline-content{margin-left:0;max-width:760px}
+}
+
+/* Reduced motion preference */
+@media (prefers-reduced-motion: reduce){
+  .btn{transition:none}
+}
+
+/* hover / focus details reveal */
+.timeline-content{
+  position:relative;
+  overflow:hidden; /* keep details collapse tidy */
+}
+.details{
+  max-height:0;
+  opacity:0;
+  transform:translateY(-6px);
+  transition: max-height .28s ease, opacity .22s ease, transform .22s ease;
+  color:var(--muted);
+  font-size:14px;
+  margin-top:10px;
+  padding-right:8px;
+}
+.details ul{margin:6px 0 0 18px;padding:0}
+.details li{margin:6px 0}
+
+/* reveal on hover or keyboard focus */
+.timeline-item:hover .details,
+.timeline-content:focus .details,
+.timeline-content:focus-within .details{
+  max-height:240px; /* plenty for a few lines */
+  opacity:1;
+  transform:translateY(0);
+}
+
+/* visual focus hint for keyboard users */
+.timeline-content:focus{
+  outline:2px solid rgba(79,70,229,0.18);
+  outline-offset:4px;
+}
