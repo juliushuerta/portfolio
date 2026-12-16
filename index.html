@@ -3,131 +3,328 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Julius | QA Portfolio</title>
+  <title>Julius Huerta | QA Engineer</title>
+  <meta name="description" content="Julius David A. Huerta — Quality Assurance Engineer specializing in manual and automated testing for web and mobile applications.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+  <a class="skip" href="#main">Skip to content</a>
 
-  <header class="site-header">
+  <!-- ============ HEADER ============ -->
+  <header class="site-header" id="top">
     <div class="container header-inner">
-      <div class="brand">
-        <div class="avatar" aria-hidden="true">JD</div>
-        <div>
-          <h1>Julius David A Huerta</h1>
-          <p class="sub">Quality Assurance Specialist</p>
-        </div>
-      </div>
-      <nav class="nav">
-        <a class="btn" href="mailto:juliushuerta21@email.com">Email Me</a>
+      <a class="logo" href="#top" aria-label="Julius Huerta, home">
+        <span class="logo-mark">JH</span>
+        <span class="logo-text">Julius Huerta<small>QA Engineer</small></span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Primary">
+        <a href="#experience"><span>01</span>Experience</a>
+        <a href="#about"><span>02</span>About</a>
+        <a href="#skills"><span>03</span>Expertise</a>
+        <a href="#contact"><span>04</span>Contact</a>
       </nav>
+
+      <a class="btn btn-primary header-cta" href="mailto:juliushuerta21@gmail.com">Get in touch</a>
+      <button class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span>
+      </button>
     </div>
   </header>
 
-  <main class="container">
-    <section class="intro">
-      <h2>My QA Journey</h2>
-      <p class="lead">Quality assurance professional with experience in manual and automation testing across mobile and web applications, CI/CD integration, and BDD frameworks.</p>
+  <main id="main">
+
+    <!-- ============ HERO / EXPERIENCE CAROUSEL ============ -->
+    <section class="hero" id="experience" aria-roledescription="carousel" aria-label="Professional experience">
+      <div class="container">
+        <div class="hero-top">
+          <p class="hero-name">Julius David A. Huerta<br><em>Quality Assurance Specialist</em></p>
+          <div class="hero-controls">
+            <span class="counter"><b id="slideNum">01</b> / <span id="slideTotal">07</span></span>
+            <button class="arrow" id="prev" aria-label="Previous role">&larr;</button>
+            <button class="arrow" id="next" aria-label="Next role">&rarr;</button>
+          </div>
+        </div>
+
+        <div class="slides">
+          <article class="slide is-active" data-index="0">
+            <div class="slide-copy">
+              <p class="tag">Test Automation · API Testing · Pasadena, CA</p>
+              <h1>Quality Assurance<br><em>Engineer</em></h1>
+              <p class="company">RevDojo</p>
+              <p class="lead">Driving test automation and API quality across RevDojo's software platform to enable fast, reliable releases.</p>
+              <ul class="checks">
+                <li>Design, build and maintain automated test suites for core product workflows.</li>
+                <li>Validate REST APIs for functionality, data integrity, error handling and contract compliance.</li>
+                <li>Integrate automated and API checks into the delivery pipeline to catch regressions early.</li>
+              </ul>
+            </div>
+            <div class="slide-stat">
+              <span class="stat-big">Current</span>
+              <span class="stat-label">September 2026 – Present</span>
+            </div>
+          </article>
+
+          <article class="slide" data-index="1">
+            <div class="slide-copy">
+              <p class="tag">Data Operations · Pittsburgh, PA</p>
+              <h1>Data<br><em>Aggregator</em></h1>
+              <p class="company">Shelfmark</p>
+              <p class="lead">Aggregated, organized and validated data from multiple sources to deliver accurate, consistent and reliable datasets.</p>
+              <ul class="checks">
+                <li>Compiled and standardized data from diverse sources into structured formats.</li>
+                <li>Performed accuracy and completeness checks to maintain data integrity.</li>
+                <li>Resolved inconsistencies and documented findings for downstream teams.</li>
+              </ul>
+            </div>
+            <div class="slide-stat">
+              <span class="stat-big">12 mos</span>
+              <span class="stat-label">January 2026 – December 2026</span>
+            </div>
+          </article>
+
+          <article class="slide" data-index="2">
+            <div class="slide-copy">
+              <p class="tag">Manual &amp; Automated Testing · Remote</p>
+              <h1>QA Test<br><em>Analyst II</em></h1>
+              <p class="company">RELX (Reed Elsevier) Philippines</p>
+              <p class="lead">Delivered manual and automated testing for data-intensive products, including ECL development and BWR data validation.</p>
+              <ul class="checks">
+                <li>Developed and maintained automated end-to-end tests for business-critical workflows.</li>
+                <li>Validated complex ECL and BWR datasets and performed root-cause analysis on discrepancies.</li>
+                <li>Coordinated defect triage with developers and verified fixes within CI builds.</li>
+              </ul>
+            </div>
+            <div class="slide-stat">
+              <span class="stat-big">20 mos</span>
+              <span class="stat-label">July 2024 – February 2026</span>
+            </div>
+          </article>
+
+          <article class="slide" data-index="3">
+            <div class="slide-copy">
+              <p class="tag">Test Automation · BDD</p>
+              <h1>QA Automation<br><em>Engineer</em></h1>
+              <p class="company">iRely Philippines Inc.</p>
+              <p class="lead">Developed and maintained test automation frameworks using TestComplete, Playwright and Cucumber BDD.</p>
+              <ul class="checks">
+                <li>Engineered Playwright test suites and Cucumber feature files for regression coverage.</li>
+                <li>Integrated automated test execution into Jenkins and monitored suite health.</li>
+                <li>Mentored team members on automation best practices and test reliability.</li>
+              </ul>
+            </div>
+            <div class="slide-stat">
+              <span class="stat-big">12 mos</span>
+              <span class="stat-label">June 2023 – June 2024</span>
+            </div>
+          </article>
+
+          <article class="slide" data-index="4">
+            <div class="slide-copy">
+              <p class="tag">Regression &amp; Smoke Testing</p>
+              <h1>QA Automation<br><em>Engineer</em></h1>
+              <p class="company">DIZLOG</p>
+              <p class="lead">Built automated regression and smoke test suites to strengthen release stability.</p>
+              <ul class="checks">
+                <li>Developed regression and smoke test scripts that improved release confidence.</li>
+                <li>Prepared test data and executed cross-browser compatibility testing.</li>
+                <li>Reported defects with clear, reproducible steps to accelerate resolution.</li>
+              </ul>
+            </div>
+            <div class="slide-stat">
+              <span class="stat-big">3 mos</span>
+              <span class="stat-label">March 2023 – May 2023</span>
+            </div>
+          </article>
+
+          <article class="slide" data-index="5">
+            <div class="slide-copy">
+              <p class="tag">CI/CD Integration</p>
+              <h1>QA Automation<br><em>Engineer</em></h1>
+              <p class="company">GOETU Software Solutions</p>
+              <p class="lead">Automated test cases and integrated testing into CI/CD pipelines.</p>
+              <ul class="checks">
+                <li>Integrated automated test suites into CI pipelines as pre-release quality gates.</li>
+                <li>Established test reporting and a structured process for triaging flaky tests.</li>
+                <li>Contributed to acceptance criteria and BDD scenario definitions.</li>
+              </ul>
+            </div>
+            <div class="slide-stat">
+              <span class="stat-big">7 mos</span>
+              <span class="stat-label">January 2023 – July 2023</span>
+            </div>
+          </article>
+
+          <article class="slide" data-index="6">
+            <div class="slide-copy">
+              <p class="tag">iOS · Android</p>
+              <h1>Mobile QA<br><em>Engineer</em></h1>
+              <p class="company">EasyPos Solutions Inc.</p>
+              <p class="lead">Performed mobile application testing, defect reporting and test execution across iOS and Android.</p>
+              <ul class="checks">
+                <li>Authored mobile test cases and conducted device-farm testing sessions.</li>
+                <li>Reported and verified platform-specific defects on iOS and Android.</li>
+                <li>Collaborated with product managers on release readiness and regression scope.</li>
+              </ul>
+            </div>
+            <div class="slide-stat">
+              <span class="stat-big">24 mos</span>
+              <span class="stat-label">December 2020 – December 2022</span>
+            </div>
+          </article>
+        </div>
+
+        <div class="tabs" role="tablist" aria-label="Select a role">
+          <button role="tab" class="is-active" data-go="0"><span>01</span>RevDojo</button>
+          <button role="tab" data-go="1"><span>02</span>Shelfmark</button>
+          <button role="tab" data-go="2"><span>03</span>RELX</button>
+          <button role="tab" data-go="3"><span>04</span>iRely</button>
+          <button role="tab" data-go="4"><span>05</span>Dizlog</button>
+          <button role="tab" data-go="5"><span>06</span>GoEtu</button>
+          <button role="tab" data-go="6"><span>07</span>EasyPos</button>
+        </div>
+      </div>
     </section>
 
-    <section class="timeline" aria-label="Work experience timeline">
-      <div class="timeline-item">
-        <div class="timeline-marker" aria-hidden="true"></div>
-        <div class="timeline-content" tabindex="0">
-          <h3>Quality Test Analyst II</h3>
-          <div class="meta"><span class="company">REED ELSEVIER Philippines</span> · <span class="date">June 2024 – Present</span></div>
-          <p>Manual + Automation testing, ECL coding, BWR validation.</p>
-
-          <div class="details" aria-hidden="true">
-            <ul>
-              <li>Authored and maintained automated E2E checks for critical flows.</li>
-              <li>Validated complex ECL/BWR data and investigated discrepancies.</li>
-              <li>Triaged defects with developers and verified fixes in CI builds.</li>
-            </ul>
-          </div>
-        </div>
+    <!-- ============ MARQUEE ============ -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>Manual Testing</span><i>✦</i><span>Playwright</span><i>✦</i><span>Cucumber BDD</span><i>✦</i><span>TestComplete</span><i>✦</i><span>Jenkins CI/CD</span><i>✦</i><span>iOS &amp; Android</span><i>✦</i><span>Data Validation</span><i>✦</i><span>API Testing</span><i>✦</i>
+        <span>Manual Testing</span><i>✦</i><span>Playwright</span><i>✦</i><span>Cucumber BDD</span><i>✦</i><span>TestComplete</span><i>✦</i><span>Jenkins CI/CD</span><i>✦</i><span>iOS &amp; Android</span><i>✦</i><span>Data Validation</span><i>✦</i><span>API Testing</span><i>✦</i>
       </div>
+    </div>
 
-      <div class="timeline-item">
-        <div class="timeline-marker" aria-hidden="true"></div>
-        <div class="timeline-content" tabindex="0">
-          <h3>QA Automation Engineer</h3>
-          <div class="meta"><span class="company">iRely Philippines Inc</span> · <span class="date">June 2023 – June 2024</span></div>
-          <p>Developed and Maintained TestComplete, Playwright & Cucumber BDD test automation.</p>
-
-          <div class="details" aria-hidden="true">
-            <ul>
-              <li>Built Playwright suites and Cucumber feature files for regression.</li>
-              <li>Integrated test runs into Jenkins and monitored test health.</li>
-              <li>Mentored teammates on writing reliable automated steps.</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-
-      <div class="timeline-item">
-        <div class="timeline-marker" aria-hidden="true"></div>
-        <div class="timeline-content" tabindex="0">
-          <h3>QA Automation Engineer</h3>
-          <div class="meta"><span class="company">DIZLOG</span> · <span class="date">Mar 2023 – May 2023</span></div>
-          <p>Built automation scripts for regression and smoke testing.</p>
-
-          <div class="details" aria-hidden="true">
-            <ul>
-              <li>Created regression and smoke scripts to stabilize releases.</li>
-              <li>Prepared test data and executed cross-browser checks.</li>
-              <li>Reported actionable bugs with clear reproduction steps.</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-
-      <div class="timeline-item">
-        <div class="timeline-marker" aria-hidden="true"></div>
-        <div class="timeline-content" tabindex="0">
-          <h3>QA Automation Engineer</h3>
-          <div class="meta"><span class="company">GOETU Software Solutions</span> · <span class="date">Jan 2023 – Jul 2023</span></div>
-          <p>Automated test cases and integrated CI/CD testing pipelines.</p>
-
-          <div class="details" aria-hidden="true">
-            <ul>
-              <li>Integrated automated suites into CI pipelines for pre-release checks.</li>
-              <li>Implemented test reporting and flaky-test triage processes.</li>
-              <li>Collaborated on acceptance criteria and BDD scenarios.</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-
-      <div class="timeline-item">
-        <div class="timeline-marker" aria-hidden="true"></div>
-        <div class="timeline-content" tabindex="0">
-          <h3>Mobile QA Engineer</h3>
-          <div class="meta"><span class="company">EasyPos Solutions Inc</span> · <span class="date">Dec 2020 – Dec 2022</span></div>
-          <p>Mobile app testing, bug reporting, and test execution for iOS & Android.</p>
-
-          <div class="details" aria-hidden="true">
-            <ul>
-              <li>Authored mobile test cases and ran device-farm test sessions.</li>
-              <li>Reported and verified platform-specific defects (iOS/Android).</li>
-              <li>Collaborated with PMs on release readiness and regression scope.</li>
-            </ul>
+    <!-- ============ ABOUT ============ -->
+    <section class="section about" id="about">
+      <div class="container about-grid">
+        <p class="section-label"><span>02</span>About</p>
+        <div>
+          <h2 class="display">Building software teams can <em>trust.</em></h2>
+          <p class="lead">Quality Assurance Engineer with six years of experience in manual and automated testing across web and mobile applications. Skilled in building maintainable test automation with Playwright, TestComplete and Cucumber BDD, integrating quality gates into CI/CD pipelines, and validating complex data with precision.</p>
+          <div class="stats">
+            <div><b>6+</b><span>Years in quality assurance</span></div>
+            <div><b>7</b><span>Organizations</span></div>
+            <div><b>3</b><span>Automation frameworks</span></div>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="contact">
-      <h2>Get in Touch</h2>
-      <p>Open to QA opportunities and collaborations.</p>
-      <a class="btn" href="mailto:juliushuerta21@email.com">Email Me</a>
+    <!-- ============ SKILLS GRID ============ -->
+    <section class="section skills" id="skills">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-label"><span>03</span>Expertise</p>
+          <h2 class="display">Core <em>capabilities</em></h2>
+        </div>
+
+        <div class="filter-bar">
+          <div class="filters" role="group" aria-label="Filter capabilities">
+            <button class="is-active" data-filter="all">All</button>
+            <button data-filter="automation">Automation</button>
+            <button data-filter="manual">Manual &amp; Data</button>
+            <button data-filter="mobile">Mobile</button>
+            <button data-filter="pipeline">CI/CD</button>
+          </div>
+          <p class="count" aria-live="polite">Showing <b id="skillCount">9</b> capabilities</p>
+        </div>
+
+        <div class="cards">
+          <article class="card" data-cat="automation">
+            <span class="card-num">01</span><span class="card-tag">Automation</span>
+            <h3>Playwright E2E</h3>
+            <p>Cross-browser end-to-end test suites covering business-critical user journeys.</p>
+          </article>
+          <article class="card" data-cat="automation">
+            <span class="card-num">02</span><span class="card-tag">Automation</span>
+            <h3>Cucumber BDD</h3>
+            <p>Feature files and step definitions aligned with acceptance criteria.</p>
+          </article>
+          <article class="card" data-cat="automation">
+            <span class="card-num">03</span><span class="card-tag">Automation</span>
+            <h3>TestComplete</h3>
+            <p>Development and maintenance of TestComplete regression projects.</p>
+          </article>
+          <article class="card" data-cat="pipeline">
+            <span class="card-num">04</span><span class="card-tag">CI/CD</span>
+            <h3>Jenkins Integration</h3>
+            <p>Automated test execution embedded in pipelines as pre-release quality gates.</p>
+          </article>
+          <article class="card" data-cat="automation">
+            <span class="card-num">05</span><span class="card-tag">Automation</span>
+            <h3>API Testing</h3>
+            <p>Validation of REST APIs for functionality, data integrity, error handling and contracts.</p>
+          </article>
+          <article class="card" data-cat="manual">
+            <span class="card-num">06</span><span class="card-tag">Manual</span>
+            <h3>Regression &amp; Smoke</h3>
+            <p>Comprehensive regression and smoke coverage supported by well-prepared test data.</p>
+          </article>
+          <article class="card" data-cat="manual">
+            <span class="card-num">07</span><span class="card-tag">Data</span>
+            <h3>Data Validation</h3>
+            <p>Aggregation and validation of complex datasets, including ECL and BWR outputs.</p>
+          </article>
+          <article class="card" data-cat="manual">
+            <span class="card-num">08</span><span class="card-tag">Manual</span>
+            <h3>Defect Management</h3>
+            <p>Clear, reproducible defect reports tracked through to verified resolution.</p>
+          </article>
+          <article class="card" data-cat="mobile">
+            <span class="card-num">09</span><span class="card-tag">Mobile</span>
+            <h3>iOS &amp; Android</h3>
+            <p>Mobile test design, device-farm execution and platform-specific defect verification.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CTA BANNER ============ -->
+    <section class="container">
+      <div class="banner">
+        <h2>Ready to ship releases with <em>confidence?</em></h2>
+        <a class="btn btn-dark" href="mailto:juliushuerta21@gmail.com">Start a conversation &rarr;</a>
+      </div>
+    </section>
+
+    <!-- ============ CLOSING CTA ============ -->
+    <section class="section closing" id="contact">
+      <div class="container">
+        <p class="section-label"><span>04</span>Contact</p>
+        <h2 class="mega">Let's<br>talk.</h2>
+        <div class="closing-row">
+          <p class="lead">Open to Quality Assurance opportunities and professional collaborations.</p>
+          <a class="btn btn-primary btn-lg" href="mailto:juliushuerta21@gmail.com">Email me &rarr;</a>
+        </div>
+      </div>
     </section>
   </main>
 
+  <!-- ============ FOOTER ============ -->
   <footer class="site-footer">
-    <div class="container">
-      <p>&copy; <span id="year">2025</span> Julius | All Glory To Jesus</p>
+    <div class="container footer-grid">
+      <div>
+        <a class="logo" href="#top"><span class="logo-mark">JH</span><span class="logo-text">Julius Huerta<small>QA Engineer</small></span></a>
+        <p class="muted">Manual and automated testing for web and mobile applications.</p>
+      </div>
+      <div>
+        <h4>Navigate</h4>
+        <a href="#experience">Experience</a>
+        <a href="#about">About</a>
+        <a href="#skills">Expertise</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <a href="mailto:juliushuerta21@gmail.com">juliushuerta21@gmail.com</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; <span id="year">2026</span> Julius Huerta · All Glory To Jesus</p>
+      <a href="#top">Back to top &uarr;</a>
     </div>
   </footer>
 
