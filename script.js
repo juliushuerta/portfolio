@@ -89,6 +89,24 @@
   els.forEach(el => io.observe(el));
 })();
 
+// ---------- Scroll-to-top button ----------
+(function () {
+  const btn = document.querySelector('.to-top');
+  if (!btn) return;
+  const update = () => btn.classList.toggle('is-visible', window.scrollY > 600);
+  window.addEventListener('scroll', update, { passive: true });
+  update();
+})();
+
+// Links to #top point at the sticky header, which the browser treats as
+// already in view — so scroll the window itself.
+document.querySelectorAll('a[href="#top"]').forEach(a => a.addEventListener('click', e => {
+  e.preventDefault();
+  const smooth = !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  window.scrollTo({ top: 0, behavior: smooth ? 'smooth' : 'auto' });
+  history.replaceState(null, '', location.pathname + location.search);
+}));
+
 // ---------- Footer year ----------
 (function () {
   const yearEl = document.getElementById('year');
