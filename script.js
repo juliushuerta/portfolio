@@ -33,7 +33,7 @@
   document.getElementById('next').addEventListener('click', () => { go(current + 1); restart(); });
   tabs.forEach(t => t.addEventListener('click', () => { go(+t.dataset.go); restart(); }));
 
-  const hero = document.querySelector('.hero');
+  const hero = document.querySelector('.experience');
   hero.addEventListener('mouseenter', () => clearInterval(timer));
   hero.addEventListener('mouseleave', restart);
   hero.addEventListener('keydown', e => {
